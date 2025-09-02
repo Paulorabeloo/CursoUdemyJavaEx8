@@ -1,0 +1,18 @@
+import javax.xml.transform.Source;
+import java.sql.SQLOutput;
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        int numero = sc.nextByte();
+
+        if (numero >= 0) {
+            System.out.println("NAO NEGATIVO");
+        } else {
+            System.out.println("NEGATIVO");
+        }
+    }
+}
